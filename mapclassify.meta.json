@@ -1,0 +1,102 @@
+{
+ "lib": "mapclassify",
+ "top": "mapclassify",
+ "roots": [
+  "mapclassify"
+ ],
+ "title": "مكتبة mapclassify — مكتبة mapclassify للغة APL للغة APL",
+ "funcs": 50,
+ "consts": 4,
+ "mods": [
+  "mapclassify",
+  "mapclassify.classifiers",
+  "mapclassify.datasets.calemp.data",
+  "mapclassify.greedy",
+  "mapclassify.pooling",
+  "mapclassify.util"
+ ],
+ "dropped_syntax": [],
+ "dropped_unresolved": [
+  "mapclassify.greedy.greedy"
+ ],
+ "names_preserved": 54,
+ "names_added": 0,
+ "names_published_name_taken": [],
+ "func_items": {
+  "مابكلاسيفي_بولينج_بوليد": "mapclassify.pooling.Pooled",
+  "مابكلاسيفي_داتاسيتس_كاليمب_بيانات_حمّل": "mapclassify.datasets.calemp.data.load",
+  "مابكلاسيفي_كلاسيفيرس_K_كلاسيفيرس": "mapclassify.classifiers.KClassifiers",
+  "مابكلاسيفي_كلاسيفيرس_أقصى_P": "mapclassify.classifiers.MaxP",
+  "مابكلاسيفي_كلاسيفيرس_بريتي_بريكس": "mapclassify.classifiers.PrettyBreaks",
+  "مابكلاسيفي_كلاسيفيرس_بوكس_بلوت": "mapclassify.classifiers.BoxPlot",
+  "مابكلاسيفي_كلاسيفيرس_بوكس_بلوت_حدّث": "mapclassify.classifiers.BoxPlot.update",
+  "مابكلاسيفي_كلاسيفيرس_بيرسينتيليس": "mapclassify.classifiers.Percentiles",
+  "مابكلاسيفي_كلاسيفيرس_بيرسينتيليس_حدّث": "mapclassify.classifiers.Percentiles.update",
+  "مابكلاسيفي_كلاسيفيرس_بين": "mapclassify.classifiers.bin",
+  "مابكلاسيفي_كلاسيفيرس_بين_1_د": "mapclassify.classifiers.bin1d",
+  "مابكلاسيفي_كلاسيفيرس_بين_C": "mapclassify.classifiers.binC",
+  "مابكلاسيفي_كلاسيفيرس_جادف": "mapclassify.classifiers.gadf",
+  "مابكلاسيفي_كلاسيفيرس_جينكس_كاسبال": "mapclassify.classifiers.JenksCaspall",
+  "مابكلاسيفي_كلاسيفيرس_جينكس_كاسبال_سامبليد": "mapclassify.classifiers.JenksCaspallSampled",
+  "مابكلاسيفي_كلاسيفيرس_جينكس_كاسبال_سامبليد_حدّث": "mapclassify.classifiers.JenksCaspallSampled.update",
+  "مابكلاسيفي_كلاسيفيرس_جينكس_كاسبال_فورسيد": "mapclassify.classifiers.JenksCaspallForced",
+  "مابكلاسيفي_كلاسيفيرس_حمّل_يكسامبل": "mapclassify.classifiers.load_example",
+  "مابكلاسيفي_كلاسيفيرس_رأس_ذيل_بريكس": "mapclassify.classifiers.HeadTailBreaks",
+  "مابكلاسيفي_كلاسيفيرس_رأس_ذيل_بريكس_2": "mapclassify.classifiers.head_tail_breaks",
+  "مابكلاسيفي_كلاسيفيرس_ستد_متوسط": "mapclassify.classifiers.StdMean",
+  "مابكلاسيفي_كلاسيفيرس_ستد_متوسط_حدّث": "mapclassify.classifiers.StdMean.update",
+  "مابكلاسيفي_كلاسيفيرس_طبيعي_بريكس": "mapclassify.classifiers.NaturalBreaks",
+  "مابكلاسيفي_كلاسيفيرس_طبيعي_بريكس_2": "mapclassify.classifiers.natural_breaks",
+  "مابكلاسيفي_كلاسيفيرس_طبيعي_بريكس_حدّث": "mapclassify.classifiers.NaturalBreaks.update",
+  "مابكلاسيفي_كلاسيفيرس_طبّق_كلاسيفير": "mapclassify.classifiers.MapClassifier",
+  "مابكلاسيفي_كلاسيفيرس_طبّق_كلاسيفير_بلوت": "mapclassify.classifiers.MapClassifier.plot",
+  "مابكلاسيفي_كلاسيفيرس_طبّق_كلاسيفير_بلوت_هيستوجرام": "mapclassify.classifiers.MapClassifier.plot_histogram",
+  "مابكلاسيفي_كلاسيفيرس_طبّق_كلاسيفير_تابل": "mapclassify.classifiers.MapClassifier.table",
+  "مابكلاسيفي_كلاسيفيرس_طبّق_كلاسيفير_جد_بين": "mapclassify.classifiers.MapClassifier.find_bin",
+  "مابكلاسيفي_كلاسيفيرس_طبّق_كلاسيفير_جلب_ادكم": "mapclassify.classifiers.MapClassifier.get_adcm",
+  "مابكلاسيفي_كلاسيفيرس_طبّق_كلاسيفير_جلب_تس": "mapclassify.classifiers.MapClassifier.get_tss",
+  "مابكلاسيفي_كلاسيفيرس_طبّق_كلاسيفير_جلب_جادف": "mapclassify.classifiers.MapClassifier.get_gadf",
+  "مابكلاسيفي_كلاسيفيرس_طبّق_كلاسيفير_جلب_فمت": "mapclassify.classifiers.MapClassifier.get_fmt",
+  "مابكلاسيفي_كلاسيفيرس_طبّق_كلاسيفير_جلب_ليجيند_كلاسيس": "mapclassify.classifiers.MapClassifier.get_legend_classes",
+  "مابكلاسيفي_كلاسيفيرس_طبّق_كلاسيفير_حدّث": "mapclassify.classifiers.MapClassifier.update",
+  "مابكلاسيفي_كلاسيفيرس_طبّق_كلاسيفير_ضبط_فمت": "mapclassify.classifiers.MapClassifier.set_fmt",
+  "مابكلاسيفي_كلاسيفيرس_طبّق_كلاسيفير_ماك": "mapclassify.classifiers.MapClassifier.make",
+  "مابكلاسيفي_كلاسيفيرس_فيشير_جينكس": "mapclassify.classifiers.FisherJenks",
+  "مابكلاسيفي_كلاسيفيرس_فيشير_جينكس_سامبليد": "mapclassify.classifiers.FisherJenksSampled",
+  "مابكلاسيفي_كلاسيفيرس_فيشير_جينكس_سامبليد_حدّث": "mapclassify.classifiers.FisherJenksSampled.update",
+  "مابكلاسيفي_كلاسيفيرس_كوانتيل": "mapclassify.classifiers.quantile",
+  "مابكلاسيفي_كلاسيفيرس_كوانتيليس": "mapclassify.classifiers.Quantiles",
+  "مابكلاسيفي_كلاسيفيرس_ماكسيموم_بريكس": "mapclassify.classifiers.MaximumBreaks",
+  "مابكلاسيفي_كلاسيفيرس_ماكسيموم_بريكس_حدّث": "mapclassify.classifiers.MaximumBreaks.update",
+  "مابكلاسيفي_كلاسيفيرس_وسير_ديفينيد": "mapclassify.classifiers.UserDefined",
+  "مابكلاسيفي_كلاسيفيرس_وسير_ديفينيد_بلوت": "mapclassify.classifiers.UserDefined.plot",
+  "مابكلاسيفي_كلاسيفيرس_وسير_ديفينيد_حدّث": "mapclassify.classifiers.UserDefined.update",
+  "مابكلاسيفي_كلاسيفيرس_يكوال_ينتيرفال": "mapclassify.classifiers.EqualInterval",
+  "مابكلاسيفي_وتيل_جلب_كولور_اري": "mapclassify.util.get_color_array"
+ },
+ "const_items": {
+  "مابكلاسيفي_كلاسيفيرس_FMT": "mapclassify.classifiers.FMT",
+  "مابكلاسيفي_كلاسيفيرس_HAS_NUMBA": "mapclassify.classifiers.HAS_NUMBA",
+  "مابكلاسيفي_كلاسيفيرس_K": "mapclassify.classifiers.K",
+  "مابكلاسيفي_كلاسيفيرس_سيدرانج": "mapclassify.classifiers.SEEDRANGE"
+ },
+ "environment": {
+  "python": "3.10.12",
+  "packages": {
+   "mapclassify": {
+    "distributions": {
+     "mapclassify": "2.8.1"
+    },
+    "paths": 54
+   }
+  }
+ },
+ "path_delta_by_root": {
+  "mapclassify": {
+   "added": 0,
+   "removed": 5
+  }
+ },
+ "words_before": 59,
+ "words_after": 54
+}

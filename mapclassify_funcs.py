@@ -1,6 +1,6 @@
 """مولّد تلقائياً — مكتبة mapclassify لـ APL.
 
-مكتبة mapclassify للغة APL.
+مكتبة mapclassify — مكتبة mapclassify للغة APL للغة APL.
 
 كل الأسماء وُلّدت آلياً من معرّفات الحزمة الحقيقية mapclassify، وتُرجم كل اسم إلى مسار
 Python كامل. كل عنصر يشير إلى كائن Python حقيقي في الحزمة.
@@ -11,9 +11,6 @@ import re
 MAPCLASSIFY_FUNCS = {
     "مابكلاسيفي_بولينج_بوليد": "mapclassify.pooling.Pooled",
     "مابكلاسيفي_داتاسيتس_كاليمب_بيانات_حمّل": "mapclassify.datasets.calemp.data.load",
-    "مابكلاسيفي_قيمة_حسب_الفا_ترونكات_كولورماب": "mapclassify.value_by_alpha.truncate_colormap",
-    "مابكلاسيفي_قيمة_حسب_الفا_شيفت_كولورماب": "mapclassify.value_by_alpha.shift_colormap",
-    "مابكلاسيفي_قيمة_حسب_الفا_فبا_تشوروبليث": "mapclassify.value_by_alpha.vba_choropleth",
     "مابكلاسيفي_كلاسيفيرس_K_كلاسيفيرس": "mapclassify.classifiers.KClassifiers",
     "مابكلاسيفي_كلاسيفيرس_أقصى_P": "mapclassify.classifiers.MaxP",
     "مابكلاسيفي_كلاسيفيرس_بريتي_بريكس": "mapclassify.classifiers.PrettyBreaks",
@@ -39,7 +36,6 @@ MAPCLASSIFY_FUNCS = {
     "مابكلاسيفي_كلاسيفيرس_طبيعي_بريكس_حدّث": "mapclassify.classifiers.NaturalBreaks.update",
     "مابكلاسيفي_كلاسيفيرس_طبّق_كلاسيفير": "mapclassify.classifiers.MapClassifier",
     "مابكلاسيفي_كلاسيفيرس_طبّق_كلاسيفير_بلوت": "mapclassify.classifiers.MapClassifier.plot",
-    "مابكلاسيفي_كلاسيفيرس_طبّق_كلاسيفير_بلوت_ليجيندجرام": "mapclassify.classifiers.MapClassifier.plot_legendgram",
     "مابكلاسيفي_كلاسيفيرس_طبّق_كلاسيفير_بلوت_هيستوجرام": "mapclassify.classifiers.MapClassifier.plot_histogram",
     "مابكلاسيفي_كلاسيفيرس_طبّق_كلاسيفير_تابل": "mapclassify.classifiers.MapClassifier.table",
     "مابكلاسيفي_كلاسيفيرس_طبّق_كلاسيفير_جد_بين": "mapclassify.classifiers.MapClassifier.find_bin",
@@ -66,19 +62,18 @@ MAPCLASSIFY_FUNCS = {
 }
 
 MAPCLASSIFY_CONSTS = {
-    "مابكلاسيفي_قيمة_حسب_الفا_MPL_افيلابل": "mapclassify.value_by_alpha.MPL_AVAILABLE",
     "مابكلاسيفي_كلاسيفيرس_FMT": "mapclassify.classifiers.FMT",
     "مابكلاسيفي_كلاسيفيرس_HAS_NUMBA": "mapclassify.classifiers.HAS_NUMBA",
     "مابكلاسيفي_كلاسيفيرس_K": "mapclassify.classifiers.K",
     "مابكلاسيفي_كلاسيفيرس_سيدرانج": "mapclassify.classifiers.SEEDRANGE",
 }
 
-IMPORT_MODULES = ['mapclassify', 'mapclassify.classifiers', 'mapclassify.datasets.calemp.data', 'mapclassify.greedy', 'mapclassify.pooling', 'mapclassify.util', 'mapclassify.value_by_alpha']
+IMPORT_MODULES = ['mapclassify', 'mapclassify.classifiers', 'mapclassify.datasets.calemp.data', 'mapclassify.greedy', 'mapclassify.pooling', 'mapclassify.util']
 IMPORT_CHECK = r"(?<![\w.])(?:mapclassify)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 
 MAPCLASSIFY_HELP = [
-    "# mapclassify - مكتبة mapclassify للغة APL",
+    "# mapclassify - مكتبة mapclassify — مكتبة mapclassify للغة APL للغة APL",
 ]
 
 _MAPCLASSIFY_TOKEN = re.compile(

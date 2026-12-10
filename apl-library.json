@@ -3,7 +3,7 @@
  "package": "mapclassify",
  "version": "1.0.0",
  "title": "مكتبة mapclassify للغة APL",
- "description": "مكتبة mapclassify للغة APL. كلمات عربية للغة APL تلف حزمة mapclassify.",
+ "description": "تصنيف البيانات للخرائط الملوّنة بأسماء عربية: المصنّفات وطرق التجميع.",
  "entry": "mapclassify_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
